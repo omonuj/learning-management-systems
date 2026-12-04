@@ -18,7 +18,7 @@ imageio==2.37.4
 imageio-ffmpeg==0.6.0
 inflection==0.5.1
 jsonschema==4.23.0
-jsonschema-specifications==2025.4.1
+jsonschema-specifications==2025.9.1
 marshmallow==4.0.0
 moviepy==2.1.2
 numpy==1.26.4
