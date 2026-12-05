@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for your interest in improving the Learning Management System.
+Thanks for your interest in improving the CourseGlow API.
 
 ## Getting started
 

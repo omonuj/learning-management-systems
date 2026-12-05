@@ -1,13 +1,13 @@
 <div align="center">
 
-# 🎓 LearnNow — Learning Management System
+# 🎓 CourseGlow — Online Course Marketplace
 
 **A production-style course marketplace backend built with Django REST Framework.**
 
 Teachers publish paid courses, students browse, buy, enrol, learn, and earn certificates — all through a clean, documented, JWT-secured REST API.
 
-[![CI](https://github.com/omonuj/learning-management-systems/actions/workflows/ci.yml/badge.svg)](https://github.com/omonuj/learning-management-systems/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/omonuj/learning-management-systems/actions/workflows/codeql.yml/badge.svg)](https://github.com/omonuj/learning-management-systems/actions/workflows/codeql.yml)
+[![CI](https://github.com/omonuj/courseglow-api/actions/workflows/ci.yml/badge.svg)](https://github.com/omonuj/courseglow-api/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/omonuj/courseglow-api/actions/workflows/codeql.yml/badge.svg)](https://github.com/omonuj/courseglow-api/actions/workflows/codeql.yml)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Django](https://img.shields.io/badge/Django-5.2-092E20?logo=django&logoColor=white)](https://www.djangoproject.com/)
 [![DRF](https://img.shields.io/badge/DRF-3.16-A30000?logo=django&logoColor=white)](https://www.django-rest-framework.org/)
@@ -17,7 +17,7 @@ Teachers publish paid courses, students browse, buy, enrol, learn, and earn cert
 [![Deployed on Render](https://img.shields.io/badge/Deployed-Render-46E3B7?logo=render&logoColor=white)](https://render.com/)
 [![License](https://img.shields.io/badge/License-BSD-blue.svg)](#-license)
 
-[Live API](https://learning-management-systems-10.onrender.com/) · [API Docs (Swagger)](https://learning-management-systems-10.onrender.com/) · [Report a Bug](https://github.com/omonuj/learning-management-systems/issues)
+[Live API](https://learning-management-systems-10.onrender.com/) · [API Docs (Swagger)](https://learning-management-systems-10.onrender.com/) · [Report a Bug](https://github.com/omonuj/courseglow-api/issues)
 
 </div>
 
@@ -42,7 +42,7 @@ Teachers publish paid courses, students browse, buy, enrol, learn, and earn cert
 
 ## 🧭 Overview
 
-**LearnNow** is the backend for an online learning platform in the style of Udemy or Coursera. It exposes a REST API that a separate frontend (a React / Vite single-page app) consumes to deliver the full learning experience.
+**CourseGlow** is the backend for an online course marketplace. It exposes a REST API that a separate frontend (a React / Vite single-page app) consumes to deliver the learning experience.
 
 The system supports three roles — **Learners**, **Tutors (Teachers)**, and **Admins** — and covers the complete lifecycle of a course: authoring, publishing, discovery, purchase, enrolment, progress tracking, certification, reviews, and course Q&A.
 
@@ -98,10 +98,10 @@ It was built as a capstone project to demonstrate end-to-end backend engineering
 
 ## 🏗 Architecture
 
-LearnNow uses a modular Django layout — a project package (`learning/`) plus one focused app per bounded context. Each app owns its own models, serializers, views, and URLs, and apps reference one another through Django's string-based model references to keep coupling loose.
+CourseGlow uses a modular Django layout — a project package (`learning/`) plus one focused app per bounded context. Each app owns its own models, serializers, views, and URLs, and apps reference one another through Django's string-based model references to keep coupling loose.
 
 ```
-learning-management-systems/
+courseglow-api/
 ├── manage.py                # Django management entrypoint
 ├── requirements.txt
 ├── learning/                # Project config (settings, root URLconf, WSGI/ASGI)
@@ -220,8 +220,8 @@ curl http://127.0.0.1:8000/api/profile/ \
 
 ```bash
 # 1. Clone
-git clone https://github.com/omonuj/learning-management-systems.git
-cd learning-management-systems
+git clone https://github.com/omonuj/courseglow-api.git
+cd courseglow-api
 
 # 2. Virtual environment
 python3 -m venv venv
@@ -300,7 +300,7 @@ This is an actively developed capstone project. Known items to harden before tru
 **Jonah Odoh**
 
 - GitHub: [@omonuj](https://github.com/omonuj)
-- Project: [learning-management-systems](https://github.com/omonuj/learning-management-systems)
+- Project: [courseglow-api](https://github.com/omonuj/courseglow-api)
 
 ---
 
