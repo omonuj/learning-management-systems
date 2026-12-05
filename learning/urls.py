@@ -31,9 +31,9 @@ from drf_yasg import openapi
 
 schema_view = get_schema_view(
    openapi.Info(
-      title="LearnNow Backend APIs",
+      title="CourseGlow API",
       default_version='v1',
-      description="This is the API documentation for LearnNow By Jonah,  LMS CapstoneProject APIs",
+      description="API documentation for the CourseGlow online course marketplace.",
       terms_of_service="https://www.google.com/policies/terms/",
       contact=openapi.Contact(email="destiny@gmail.com"),
       license=openapi.License(name="BSD License"),

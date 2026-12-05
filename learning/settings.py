@@ -212,11 +212,11 @@ FRONTEND_SITE_URL = env("FRONTEND_SITE_URL")
 
 
 JAZZMIN_SETTINGS = {
-    "site_title": "BrightLogic Admin",
-    "site_header": "learnNow LMS",
-    "site_brand": "learnNow LMS",
-    "welcome_sign": "Welcome to LearnNow LMS",
-    "copyright": "LearnNow LMS Ltd",
+    "site_title": "CourseGlow Admin",
+    "site_header": "CourseGlow",
+    "site_brand": "CourseGlow",
+    "welcome_sign": "Welcome to CourseGlow",
+    "copyright": "CourseGlow",
 
     "show_ui_builder": False,
 }
